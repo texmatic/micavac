@@ -1,0 +1,11 @@
+#include <iostream>
+
+int main() {
+    // Loop through all numbers from 1 to 100
+    for (int number = 1; number <= 100; number++) {
+        std::cout << number << " ";
+    }
+
+    std::cout << std::endl;
+    return 0;
+}

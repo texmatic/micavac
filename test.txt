@@ -3,7 +3,7 @@
 int main() {
     // Loop through all numbers from 1 to 100
     for (int number = 1; number <= 110; number++) {
-        std::cout << number << " ";
+        std::cout << number << " plc";
     }
 
     std::cout << std::endl;
